@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 5 Months My bbe ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .card {
+        position: relative;
+        background: white;
+        width: 85%;
+        max-width: 750px;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        text-align: center;
+        z-index: 2;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+        color: #ff4d6d;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 18px;
+        color: #444;
+        line-height: 1.6;
+    }
+
+    img {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin: 20px 0;
+        border: 5px solid #ff4d6d;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        background: #ff4d6d;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #e63950;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Floating hearts */
+    .heart {
+        position: absolute;
+        bottom: -50px;
+        color: rgba(255, 0, 80, 0.7);
+        font-size: 20px;
+        animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+        to {
+            transform: translateY(-110vh);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Happy 5 Months Anniversary ❤️</h1>
+
+    <!-- Replace with her picture -->
+    <img src="her-photo.jpg" alt="My Love">
+
+    <p>
+        These five months with you have been the most beautiful time of my life.
+        Every moment with you feels special and unforgettable.
+    </p>
+
+    <p>
+        Thank you for being my happiness, my comfort, and my favorite person.
+        I promise to marry with you one day my bbe.
+    </p>
+
+    <button onclick="showLove()">Click for Surprise 💌</button>
+</div>
+
+<script>
+    function showLove() {
+        alert("You are my favorite person in the world ❤️ Happy 5 Months!");
+    }
+
+    // Create floating hearts
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+        heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 5000);
+    }
+
+    setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
